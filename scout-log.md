@@ -830,3 +830,47 @@
 - [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-11-30T21:15 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1451
 - [bounty:Ikalus1988/MisakaNet] [Bounty] Answer the 2 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6033
 - [bounty:Ikalus1988/MisakaNet] [Bounty] Answer the 2 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6032
+
+## 2026-12-03
+
+### devpost — FETCH FAILED: HTTP Error 403: Forbidden
+### kaggle — SKIPPED (no creds; operator gate: add KAGGLE_USERNAME/KEY as repo secrets)
+### drivendata — 20 listed
+- [drivendata] The Geologic Enhanced Mapping System (GEMS) Prize Challenge | https://www.drivendata.org/competitions/306/competition-doe-gems/
+- [drivendata] What&#x27;s Up, Docs? Document Summarization with LLMs | https://www.drivendata.org/competitions/297/whats-up-docs/
+- [drivendata] Flu Shot Learning: Predict H1N1 and Seasonal Flu Vaccines | https://www.drivendata.org/competitions/66/flu-shot-learning/
+- [drivendata] Conser-vision Practice Area: Image Classification | https://www.drivendata.org/competitions/87/competition-image-classification-wildlife-conservation/
+- [drivendata] Richter&#x27;s Predictor: Modeling Earthquake Damage | https://www.drivendata.org/competitions/57/nepal-earthquake/
+- [drivendata] DengAI: Predicting Disease Spread | https://www.drivendata.org/competitions/44/dengai-predicting-disease-spread/
+- [drivendata] Pump it Up: Data Mining the Water Table | https://www.drivendata.org/competitions/7/pump-it-up-data-mining-the-water-table/
+- [drivendata] DaT Parkinson&#x27;s Challenge | https://www.drivendata.org/competitions/311/dat-parkinsons-challenge/
+- [drivendata] Goodnight Moon, Hello Early Literacy Screening | https://www.drivendata.org/competitions/298/literacy-screening/
+- [drivendata] SNOMED CT Entity Linking Challenge | https://www.drivendata.org/competitions/258/competition-snomed-ct/
+- [drivendata] Kelp Wanted: Segmenting Kelp Forests | https://www.drivendata.org/competitions/255/kelp-forest-segmentation/
+- [drivendata] Pale Blue Dot: Visualization Challenge | https://www.drivendata.org/competitions/256/pale-blue-dot/
+- [drivendata] Unsupervised Wisdom: Explore Medical Narratives on Older Adult Falls | https://www.drivendata.org/competitions/217/cdc-fall-narratives/
+- [drivendata] Research Rovers: AI Research Assistants for NASA | https://www.drivendata.org/competitions/252/ai-research-assistants/
+- [drivendata] VisioMel Challenge: Predicting Melanoma Relapse | https://www.drivendata.org/competitions/148/visiomel-melanoma/
+- [drivendata] Tick Tick Bloom: Harmful Algal Bloom Detection Challenge | https://www.drivendata.org/competitions/143/tick-tick-bloom/
+- [drivendata] The BioMassters | https://www.drivendata.org/competitions/99/biomass-estimation/
+- [drivendata] Mars Spectrometry 2: Gas Chromatography | https://www.drivendata.org/competitions/97/nasa-mars-gcms/
+- [drivendata] Where&#x27;s Whale-do? | https://www.drivendata.org/competitions/96/beluga-whales/
+- [drivendata] Mars Spectrometry: Detect Evidence for Past Habitability | https://www.drivendata.org/competitions/93/nasa-mars-spectrometry/
+### zindi — 0 listed
+- none parsed
+### github-bounties — 15 open
+- [bounty:ejspeed-cmd/crash-bot] Evaluate a crash-game strategy with reproducible zero-stake testing | see issue | https://github.com/ejspeed-cmd/crash-bot/issues/2
+- [bounty:SPLURT-Station/S.P.L.U.R.T-tg] [BOUNTY] Suggestion #1345 | see issue | https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1449
+- [bounty:fitzss/valun-open] [Bounty: 5 Credits] GitHub Action: Add `mode: claim-status` with Step Summary &  | see issue | https://github.com/fitzss/valun-open/issues/27
+- [bounty:fitzss/valun-open] Bounty Bill (Drop 2 #6 · 5 Credits): Read-only zero-network valun_audit_patch MC | see issue | https://github.com/fitzss/valun-open/issues/20
+- [bounty:fitzss/valun-open] Bounty Bill (Drop 2 #4 · 3 Credits): Offline --diff-file mode for npx @fitzdoud/ | see issue | https://github.com/fitzss/valun-open/issues/18
+- [bounty:fitzss/valun-open] Bounty Bill (Drop 2 #3 · 5 Credits): Offline GitHub bounty/award markdown parser | see issue | https://github.com/fitzss/valun-open/issues/17
+- [bounty:fitzss/valun-open] Bounty Bill (Drop 2 #1 · 3 Credits): Wave 39 TypeScript declarations in js/src/i | see issue | https://github.com/fitzss/valun-open/issues/15
+- [bounty:auscaster/frantic-board] Frantic bounty #154: Independent audit of a fast CSV parser (csv-reader-speed-01 | $10 | https://github.com/auscaster/frantic-board/issues/615
+- [bounty:Ikalus1988/MisakaNet] [Bounty] Answer the 2 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6115
+- [bounty:Ikalus1988/MisakaNet] [Bounty] Answer the 2 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6114
+- [bounty:Ikalus1988/MisakaNet] [Bounty] Answer the 3 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6113
+- [bounty:coreguard-global/CoreGuard] [Security] Prover/verifier service leakage checklist + contribution call | see issue | https://github.com/coreguard-global/CoreGuard/issues/192
+- [bounty:SPLURT-Station/S.P.L.U.R.T-tg] [BOUNTY] Suggestion #1341 | see issue | https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1440
+- [bounty:SPLURT-Station/S.P.L.U.R.T-tg] [BOUNTY] Suggestion #1331 | see issue | https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1439
+- [bounty:SPLURT-Station/S.P.L.U.R.T-tg] [BOUNTY] Suggestion #1332 | see issue | https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1438
