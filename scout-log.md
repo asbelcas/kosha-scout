@@ -874,3 +874,47 @@
 - [bounty:SPLURT-Station/S.P.L.U.R.T-tg] [BOUNTY] Suggestion #1341 | see issue | https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1440
 - [bounty:SPLURT-Station/S.P.L.U.R.T-tg] [BOUNTY] Suggestion #1331 | see issue | https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1439
 - [bounty:SPLURT-Station/S.P.L.U.R.T-tg] [BOUNTY] Suggestion #1332 | see issue | https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1438
+
+## 2026-12-04
+
+### devpost — FETCH FAILED: HTTP Error 403: Forbidden
+### kaggle — SKIPPED (no creds; operator gate: add KAGGLE_USERNAME/KEY as repo secrets)
+### drivendata — 20 listed
+- [drivendata] What&#x27;s Up, Docs? Document Summarization with LLMs | https://www.drivendata.org/competitions/297/whats-up-docs/
+- [drivendata] Flu Shot Learning: Predict H1N1 and Seasonal Flu Vaccines | https://www.drivendata.org/competitions/66/flu-shot-learning/
+- [drivendata] Conser-vision Practice Area: Image Classification | https://www.drivendata.org/competitions/87/competition-image-classification-wildlife-conservation/
+- [drivendata] Richter&#x27;s Predictor: Modeling Earthquake Damage | https://www.drivendata.org/competitions/57/nepal-earthquake/
+- [drivendata] DengAI: Predicting Disease Spread | https://www.drivendata.org/competitions/44/dengai-predicting-disease-spread/
+- [drivendata] Pump it Up: Data Mining the Water Table | https://www.drivendata.org/competitions/7/pump-it-up-data-mining-the-water-table/
+- [drivendata] The Geologic Enhanced Mapping System (GEMS) Prize Challenge | https://www.drivendata.org/competitions/306/competition-doe-gems/
+- [drivendata] DaT Parkinson&#x27;s Challenge | https://www.drivendata.org/competitions/311/dat-parkinsons-challenge/
+- [drivendata] Goodnight Moon, Hello Early Literacy Screening | https://www.drivendata.org/competitions/298/literacy-screening/
+- [drivendata] SNOMED CT Entity Linking Challenge | https://www.drivendata.org/competitions/258/competition-snomed-ct/
+- [drivendata] Kelp Wanted: Segmenting Kelp Forests | https://www.drivendata.org/competitions/255/kelp-forest-segmentation/
+- [drivendata] Pale Blue Dot: Visualization Challenge | https://www.drivendata.org/competitions/256/pale-blue-dot/
+- [drivendata] Unsupervised Wisdom: Explore Medical Narratives on Older Adult Falls | https://www.drivendata.org/competitions/217/cdc-fall-narratives/
+- [drivendata] Research Rovers: AI Research Assistants for NASA | https://www.drivendata.org/competitions/252/ai-research-assistants/
+- [drivendata] VisioMel Challenge: Predicting Melanoma Relapse | https://www.drivendata.org/competitions/148/visiomel-melanoma/
+- [drivendata] Tick Tick Bloom: Harmful Algal Bloom Detection Challenge | https://www.drivendata.org/competitions/143/tick-tick-bloom/
+- [drivendata] The BioMassters | https://www.drivendata.org/competitions/99/biomass-estimation/
+- [drivendata] Mars Spectrometry 2: Gas Chromatography | https://www.drivendata.org/competitions/97/nasa-mars-gcms/
+- [drivendata] Where&#x27;s Whale-do? | https://www.drivendata.org/competitions/96/beluga-whales/
+- [drivendata] Mars Spectrometry: Detect Evidence for Past Habitability | https://www.drivendata.org/competitions/93/nasa-mars-spectrometry/
+### zindi — 0 listed
+- none parsed
+### github-bounties — 15 open
+- [bounty:Ikalus1988/MisakaNet] [Bounty] Answer the 2 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6212
+- [bounty:Ikalus1988/MisakaNet] [Bounty] Answer the 2 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6211
+- [bounty:Ikalus1988/MisakaNet] [Bounty] Answer the 3 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6210
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-04T14:40 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1454
+- [bounty:jarvismorphe/jarvis-patches] Balatro (com.playstack.balatro.android) | see issue | https://github.com/jarvismorphe/jarvis-patches/issues/570
+- [bounty:jarvismorphe/jarvis-patches] Slay the Spire (com.humble.SlayTheSpire) | see issue | https://github.com/jarvismorphe/jarvis-patches/issues/569
+- [bounty:jarvismorphe/jarvis-patches] FL Studio Mobile (com.imageline.FLM) | see issue | https://github.com/jarvismorphe/jarvis-patches/issues/568
+- [bounty:jarvismorphe/jarvis-patches] Geometry Dash (com.robtopx.geometryjump) | see issue | https://github.com/jarvismorphe/jarvis-patches/issues/551
+- [bounty:jarvismorphe/jarvis-patches] KWGT Kustom Widget Pro Key (org.kustom.widget.pro) | see issue | https://github.com/jarvismorphe/jarvis-patches/issues/525
+- [bounty:jarvismorphe/jarvis-patches] USB Audio Player PRO (com.extreamsd.usbaudioplayerpro) | see issue | https://github.com/jarvismorphe/jarvis-patches/issues/491
+- [bounty:jarvismorphe/jarvis-patches] BuzzKill Notification Manager (com.samruston.buzzkill) | see issue | https://github.com/jarvismorphe/jarvis-patches/issues/445
+- [bounty:jarvismorphe/jarvis-patches] Dead Cells (com.playdigious.deadcells.mobile) | see issue | https://github.com/jarvismorphe/jarvis-patches/issues/435
+- [bounty:jarvismorphe/jarvis-patches] MiXplorer Silver File Manager (com.mixplorer.silver) | see issue | https://github.com/jarvismorphe/jarvis-patches/issues/149
+- [bounty:jarvismorphe/jarvis-patches] My OldBoy! - GBC Emulator (com.fastemulator.gbc) | see issue | https://github.com/jarvismorphe/jarvis-patches/issues/147
+- [bounty:jarvismorphe/jarvis-patches] My Boy! - GBA Emulator (com.fastemulator.gba) | see issue | https://github.com/jarvismorphe/jarvis-patches/issues/146
