@@ -1006,3 +1006,47 @@
 - [bounty:Ikalus1988/MisakaNet] [Bounty] `lxc proxmox` — answer 3 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6358
 - [bounty:Ikalus1988/MisakaNet] [Bounty] `lxc proxmox` — answer 3 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6357
 - [bounty:Ikalus1988/MisakaNet] [Bounty] `catalog sonarr verify` — answer 3 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6356
+
+## 2026-12-08
+
+### devpost — FETCH FAILED: HTTP Error 403: Forbidden
+### kaggle — SKIPPED (no creds; operator gate: add KAGGLE_USERNAME/KEY as repo secrets)
+### drivendata — 20 listed
+- [drivendata] What&#x27;s Up, Docs? Document Summarization with LLMs | https://www.drivendata.org/competitions/297/whats-up-docs/
+- [drivendata] Flu Shot Learning: Predict H1N1 and Seasonal Flu Vaccines | https://www.drivendata.org/competitions/66/flu-shot-learning/
+- [drivendata] Conser-vision Practice Area: Image Classification | https://www.drivendata.org/competitions/87/competition-image-classification-wildlife-conservation/
+- [drivendata] Richter&#x27;s Predictor: Modeling Earthquake Damage | https://www.drivendata.org/competitions/57/nepal-earthquake/
+- [drivendata] DengAI: Predicting Disease Spread | https://www.drivendata.org/competitions/44/dengai-predicting-disease-spread/
+- [drivendata] Pump it Up: Data Mining the Water Table | https://www.drivendata.org/competitions/7/pump-it-up-data-mining-the-water-table/
+- [drivendata] The Geologic Enhanced Mapping System (GEMS) Prize Challenge | https://www.drivendata.org/competitions/306/competition-doe-gems/
+- [drivendata] DaT Parkinson&#x27;s Challenge | https://www.drivendata.org/competitions/311/dat-parkinsons-challenge/
+- [drivendata] Goodnight Moon, Hello Early Literacy Screening | https://www.drivendata.org/competitions/298/literacy-screening/
+- [drivendata] SNOMED CT Entity Linking Challenge | https://www.drivendata.org/competitions/258/competition-snomed-ct/
+- [drivendata] Kelp Wanted: Segmenting Kelp Forests | https://www.drivendata.org/competitions/255/kelp-forest-segmentation/
+- [drivendata] Pale Blue Dot: Visualization Challenge | https://www.drivendata.org/competitions/256/pale-blue-dot/
+- [drivendata] Unsupervised Wisdom: Explore Medical Narratives on Older Adult Falls | https://www.drivendata.org/competitions/217/cdc-fall-narratives/
+- [drivendata] Research Rovers: AI Research Assistants for NASA | https://www.drivendata.org/competitions/252/ai-research-assistants/
+- [drivendata] VisioMel Challenge: Predicting Melanoma Relapse | https://www.drivendata.org/competitions/148/visiomel-melanoma/
+- [drivendata] Tick Tick Bloom: Harmful Algal Bloom Detection Challenge | https://www.drivendata.org/competitions/143/tick-tick-bloom/
+- [drivendata] The BioMassters | https://www.drivendata.org/competitions/99/biomass-estimation/
+- [drivendata] Mars Spectrometry 2: Gas Chromatography | https://www.drivendata.org/competitions/97/nasa-mars-gcms/
+- [drivendata] Where&#x27;s Whale-do? | https://www.drivendata.org/competitions/96/beluga-whales/
+- [drivendata] Mars Spectrometry: Detect Evidence for Past Habitability | https://www.drivendata.org/competitions/93/nasa-mars-spectrometry/
+### zindi — 0 listed
+- none parsed
+### github-bounties — 15 open
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-07T21:44 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1461
+- [bounty:Ikalus1988/MisakaNet] [Bounty] `dry files rsync run` — answer 2 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6447
+- [bounty:Ikalus1988/MisakaNet] [Bounty] `hard media migration` — answer 2 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6446
+- [bounty:Ikalus1988/MisakaNet] [Bounty] `cli pattern there` — answer 2 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6445
+- [bounty:Ikalus1988/MisakaNet] [Bounty] `failure report validation` — answer 2 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6444
+- [bounty:Ikalus1988/MisakaNet] [Bounty] `mcp parse response unable` — answer 3 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6443
+- [bounty:Ikalus1988/MisakaNet] [Bounty] `service` — answer 3 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6442
+- [bounty:Ikalus1988/MisakaNet] [Bounty] `torrent` — answer 3 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6441
+- [bounty:Ikalus1988/MisakaNet] [Bounty] `file library torrent` — answer 3 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6440
+- [bounty:Ikalus1988/MisakaNet] [Bounty] `force qbittorrent` — answer 5 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6439
+- [bounty:Ikalus1988/MisakaNet] [Bounty] `failure specific` — answer 9 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6438
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-07T19:03 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1460
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-07T07:51 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1459
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-06T23:15 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1458
+- [bounty:alfrexo95/bounty-bot] 🪙 [Web3] [Bounty] `association episode-file rescanseries se | see issue | https://github.com/alfrexo95/bounty-bot/issues/119
