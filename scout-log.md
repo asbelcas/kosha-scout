@@ -1050,3 +1050,47 @@
 - [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-07T07:51 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1459
 - [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-06T23:15 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1458
 - [bounty:alfrexo95/bounty-bot] 🪙 [Web3] [Bounty] `association episode-file rescanseries se | see issue | https://github.com/alfrexo95/bounty-bot/issues/119
+
+## 2026-12-08
+
+### devpost — FETCH FAILED: HTTP Error 403: Forbidden
+### kaggle — SKIPPED (no creds; operator gate: add KAGGLE_USERNAME/KEY as repo secrets)
+### drivendata — 20 listed
+- [drivendata] What&#x27;s Up, Docs? Document Summarization with LLMs | https://www.drivendata.org/competitions/297/whats-up-docs/
+- [drivendata] Flu Shot Learning: Predict H1N1 and Seasonal Flu Vaccines | https://www.drivendata.org/competitions/66/flu-shot-learning/
+- [drivendata] Conser-vision Practice Area: Image Classification | https://www.drivendata.org/competitions/87/competition-image-classification-wildlife-conservation/
+- [drivendata] Richter&#x27;s Predictor: Modeling Earthquake Damage | https://www.drivendata.org/competitions/57/nepal-earthquake/
+- [drivendata] DengAI: Predicting Disease Spread | https://www.drivendata.org/competitions/44/dengai-predicting-disease-spread/
+- [drivendata] Pump it Up: Data Mining the Water Table | https://www.drivendata.org/competitions/7/pump-it-up-data-mining-the-water-table/
+- [drivendata] The Geologic Enhanced Mapping System (GEMS) Prize Challenge | https://www.drivendata.org/competitions/306/competition-doe-gems/
+- [drivendata] DaT Parkinson&#x27;s Challenge | https://www.drivendata.org/competitions/311/dat-parkinsons-challenge/
+- [drivendata] Goodnight Moon, Hello Early Literacy Screening | https://www.drivendata.org/competitions/298/literacy-screening/
+- [drivendata] SNOMED CT Entity Linking Challenge | https://www.drivendata.org/competitions/258/competition-snomed-ct/
+- [drivendata] Kelp Wanted: Segmenting Kelp Forests | https://www.drivendata.org/competitions/255/kelp-forest-segmentation/
+- [drivendata] Pale Blue Dot: Visualization Challenge | https://www.drivendata.org/competitions/256/pale-blue-dot/
+- [drivendata] Unsupervised Wisdom: Explore Medical Narratives on Older Adult Falls | https://www.drivendata.org/competitions/217/cdc-fall-narratives/
+- [drivendata] Research Rovers: AI Research Assistants for NASA | https://www.drivendata.org/competitions/252/ai-research-assistants/
+- [drivendata] VisioMel Challenge: Predicting Melanoma Relapse | https://www.drivendata.org/competitions/148/visiomel-melanoma/
+- [drivendata] Tick Tick Bloom: Harmful Algal Bloom Detection Challenge | https://www.drivendata.org/competitions/143/tick-tick-bloom/
+- [drivendata] The BioMassters | https://www.drivendata.org/competitions/99/biomass-estimation/
+- [drivendata] Mars Spectrometry 2: Gas Chromatography | https://www.drivendata.org/competitions/97/nasa-mars-gcms/
+- [drivendata] Where&#x27;s Whale-do? | https://www.drivendata.org/competitions/96/beluga-whales/
+- [drivendata] Mars Spectrometry: Detect Evidence for Past Habitability | https://www.drivendata.org/competitions/93/nasa-mars-spectrometry/
+### zindi — 0 listed
+- none parsed
+### github-bounties — 15 open
+- [bounty:dmarzzz/bounty-tmplpath] [loaders] Hide templates from listings | see issue | https://github.com/dmarzzz/bounty-tmplpath/issues/8
+- [bounty:dmarzzz/bounty-tmplpath] [loaders] Expand `~` and environment variables in search paths | see issue | https://github.com/dmarzzz/bounty-tmplpath/issues/7
+- [bounty:dmarzzz/bounty-tmplpath] [loaders] Transform names before lookup | see issue | https://github.com/dmarzzz/bounty-tmplpath/issues/6
+- [bounty:dmarzzz/bounty-tmplpath] [loaders] Remember where a template was found | see issue | https://github.com/dmarzzz/bounty-tmplpath/issues/5
+- [bounty:dmarzzz/bounty-tmplpath] [loaders] Search path priority | see issue | https://github.com/dmarzzz/bounty-tmplpath/issues/4
+- [bounty:dmarzzz/bounty-tmplpath] [loaders] Validate template names | see issue | https://github.com/dmarzzz/bounty-tmplpath/issues/3
+- [bounty:dmarzzz/bounty-tmplpath] [loaders] Normalize template names | see issue | https://github.com/dmarzzz/bounty-tmplpath/issues/2
+- [bounty:dmarzzz/bounty-tmplpath] [loaders] Fallback search paths | see issue | https://github.com/dmarzzz/bounty-tmplpath/issues/1
+- [bounty:decentralpark1/bounty-tmplseek] [loaders] Hide templates from listings | see issue | https://github.com/decentralpark1/bounty-tmplseek/issues/8
+- [bounty:decentralpark1/bounty-tmplseek] [loaders] Expand `~` and environment variables in search paths | see issue | https://github.com/decentralpark1/bounty-tmplseek/issues/7
+- [bounty:decentralpark1/bounty-tmplseek] [loaders] Transform names before lookup | see issue | https://github.com/decentralpark1/bounty-tmplseek/issues/6
+- [bounty:decentralpark1/bounty-tmplseek] [loaders] Remember where a template was found | see issue | https://github.com/decentralpark1/bounty-tmplseek/issues/5
+- [bounty:decentralpark1/bounty-tmplseek] [loaders] Search path priority | see issue | https://github.com/decentralpark1/bounty-tmplseek/issues/4
+- [bounty:decentralpark1/bounty-tmplseek] [loaders] Validate template names | see issue | https://github.com/decentralpark1/bounty-tmplseek/issues/3
+- [bounty:decentralpark1/bounty-tmplseek] [loaders] Normalize template names | see issue | https://github.com/decentralpark1/bounty-tmplseek/issues/2
