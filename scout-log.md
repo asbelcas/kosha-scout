@@ -1094,3 +1094,47 @@
 - [bounty:decentralpark1/bounty-tmplseek] [loaders] Search path priority | see issue | https://github.com/decentralpark1/bounty-tmplseek/issues/4
 - [bounty:decentralpark1/bounty-tmplseek] [loaders] Validate template names | see issue | https://github.com/decentralpark1/bounty-tmplseek/issues/3
 - [bounty:decentralpark1/bounty-tmplseek] [loaders] Normalize template names | see issue | https://github.com/decentralpark1/bounty-tmplseek/issues/2
+
+## 2026-12-10
+
+### devpost — FETCH FAILED: HTTP Error 403: Forbidden
+### kaggle — SKIPPED (no creds; operator gate: add KAGGLE_USERNAME/KEY as repo secrets)
+### drivendata — 20 listed
+- [drivendata] What&#x27;s Up, Docs? Document Summarization with LLMs | https://www.drivendata.org/competitions/297/whats-up-docs/
+- [drivendata] Flu Shot Learning: Predict H1N1 and Seasonal Flu Vaccines | https://www.drivendata.org/competitions/66/flu-shot-learning/
+- [drivendata] Conser-vision Practice Area: Image Classification | https://www.drivendata.org/competitions/87/competition-image-classification-wildlife-conservation/
+- [drivendata] Richter&#x27;s Predictor: Modeling Earthquake Damage | https://www.drivendata.org/competitions/57/nepal-earthquake/
+- [drivendata] DengAI: Predicting Disease Spread | https://www.drivendata.org/competitions/44/dengai-predicting-disease-spread/
+- [drivendata] Pump it Up: Data Mining the Water Table | https://www.drivendata.org/competitions/7/pump-it-up-data-mining-the-water-table/
+- [drivendata] The Geologic Enhanced Mapping System (GEMS) Prize Challenge | https://www.drivendata.org/competitions/306/competition-doe-gems/
+- [drivendata] DaT Parkinson&#x27;s Challenge | https://www.drivendata.org/competitions/311/dat-parkinsons-challenge/
+- [drivendata] Goodnight Moon, Hello Early Literacy Screening | https://www.drivendata.org/competitions/298/literacy-screening/
+- [drivendata] SNOMED CT Entity Linking Challenge | https://www.drivendata.org/competitions/258/competition-snomed-ct/
+- [drivendata] Kelp Wanted: Segmenting Kelp Forests | https://www.drivendata.org/competitions/255/kelp-forest-segmentation/
+- [drivendata] Pale Blue Dot: Visualization Challenge | https://www.drivendata.org/competitions/256/pale-blue-dot/
+- [drivendata] Unsupervised Wisdom: Explore Medical Narratives on Older Adult Falls | https://www.drivendata.org/competitions/217/cdc-fall-narratives/
+- [drivendata] Research Rovers: AI Research Assistants for NASA | https://www.drivendata.org/competitions/252/ai-research-assistants/
+- [drivendata] VisioMel Challenge: Predicting Melanoma Relapse | https://www.drivendata.org/competitions/148/visiomel-melanoma/
+- [drivendata] Tick Tick Bloom: Harmful Algal Bloom Detection Challenge | https://www.drivendata.org/competitions/143/tick-tick-bloom/
+- [drivendata] The BioMassters | https://www.drivendata.org/competitions/99/biomass-estimation/
+- [drivendata] Mars Spectrometry 2: Gas Chromatography | https://www.drivendata.org/competitions/97/nasa-mars-gcms/
+- [drivendata] Where&#x27;s Whale-do? | https://www.drivendata.org/competitions/96/beluga-whales/
+- [drivendata] Mars Spectrometry: Detect Evidence for Past Habitability | https://www.drivendata.org/competitions/93/nasa-mars-spectrometry/
+### zindi — 0 listed
+- none parsed
+### github-bounties — 15 open
+- [bounty:fitzss/gitbills] [gb_mt_mcp_fuzz_parity] 1,000-case deterministic Node <-> Python 20-tool stdio M | see issue | https://github.com/fitzss/gitbills/issues/10
+- [bounty:fitzss/gitbills] [gb_mt_passport_cli] Add gitbills passport <login> CLI & stdio MCP tool for Cont | see issue | https://github.com/fitzss/gitbills/issues/9
+- [bounty:fitzss/gitbills] [gb_mt_agents_md_vectors] Adversarial AGENTS.md policy parser & prompt-injection | see issue | https://github.com/fitzss/gitbills/issues/8
+- [bounty:fitzss/gitbills] [gb_mt_go_prove_runner] Add Go (*_test.go) fail-before / pass-after proof vector | see issue | https://github.com/fitzss/gitbills/issues/7
+- [bounty:fitzss/gitbills] [gb_mt_sarif_export] Add SARIF 2.1.0 output format (--sarif) to gitbills preflig | see issue | https://github.com/fitzss/gitbills/issues/6
+- [bounty:SPLURT-Station/S.P.L.U.R.T-tg] [BOUNTY] Suggestion #1357 | see issue | https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1463
+- [bounty:SPLURT-Station/S.P.L.U.R.T-tg] [BOUNTY] Suggestion #1359 | see issue | https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1462
+- [bounty:SPLURT-Station/S.P.L.U.R.T-tg] [BOUNTY] Suggestion #1311 | see issue | https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1461
+- [bounty:Ikalus1988/MisakaNet] [Bounty] `returns supported url` — answer 2 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6561
+- [bounty:Ikalus1988/MisakaNet] [Bounty] `canonical path repository` — answer 2 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6560
+- [bounty:alfrexo95/bounty-bot] 🪙 [Web3] [Bounty] `assistant home` — answer 3 linked questi | see issue | https://github.com/alfrexo95/bounty-bot/issues/131
+- [bounty:alfrexo95/bounty-bot] 🪙 [Web3] [Bounty] `already files partial` — answer 2 linked | see issue | https://github.com/alfrexo95/bounty-bot/issues/130
+- [bounty:alfrexo95/bounty-bot] 🪙 [Web3] [Bounty] `missing parsererror powershell` — answer | see issue | https://github.com/alfrexo95/bounty-bot/issues/129
+- [bounty:alfrexo95/bounty-bot] 🪙 [Web3] [Bounty] `check openssh pinned` — answer 2 linked  | see issue | https://github.com/alfrexo95/bounty-bot/issues/128
+- [bounty:alfrexo95/bounty-bot] 🪙 [Web3] [Bounty] `assistant home installed` — answer 2 lin | see issue | https://github.com/alfrexo95/bounty-bot/issues/127
