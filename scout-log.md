@@ -1226,3 +1226,47 @@
 - [bounty:alfrexo95/bounty-bot] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo | $3,000 | https://github.com/alfrexo95/bounty-bot/issues/132
 - [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded  | $3,000 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426
 - [bounty:SPLURT-Station/S.P.L.U.R.T-tg] [BOUNTY] Suggestion #1357 | see issue | https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1463
+
+## 2026-12-13
+
+### devpost — FETCH FAILED: HTTP Error 403: Forbidden
+### kaggle — SKIPPED (no creds; operator gate: add KAGGLE_USERNAME/KEY as repo secrets)
+### drivendata — 20 listed
+- [drivendata] Data to Discovery: Advancing Space Crops &amp; Astronaut Health | https://www.drivendata.org/competitions/314/data-to-discovery-propose/
+- [drivendata] What&#x27;s Up, Docs? Document Summarization with LLMs | https://www.drivendata.org/competitions/297/whats-up-docs/
+- [drivendata] Flu Shot Learning: Predict H1N1 and Seasonal Flu Vaccines | https://www.drivendata.org/competitions/66/flu-shot-learning/
+- [drivendata] Conser-vision Practice Area: Image Classification | https://www.drivendata.org/competitions/87/competition-image-classification-wildlife-conservation/
+- [drivendata] Richter&#x27;s Predictor: Modeling Earthquake Damage | https://www.drivendata.org/competitions/57/nepal-earthquake/
+- [drivendata] DengAI: Predicting Disease Spread | https://www.drivendata.org/competitions/44/dengai-predicting-disease-spread/
+- [drivendata] Pump it Up: Data Mining the Water Table | https://www.drivendata.org/competitions/7/pump-it-up-data-mining-the-water-table/
+- [drivendata] The Geologic Enhanced Mapping System (GEMS) Prize Challenge | https://www.drivendata.org/competitions/306/competition-doe-gems/
+- [drivendata] DaT Parkinson&#x27;s Challenge | https://www.drivendata.org/competitions/311/dat-parkinsons-challenge/
+- [drivendata] Goodnight Moon, Hello Early Literacy Screening | https://www.drivendata.org/competitions/298/literacy-screening/
+- [drivendata] SNOMED CT Entity Linking Challenge | https://www.drivendata.org/competitions/258/competition-snomed-ct/
+- [drivendata] Kelp Wanted: Segmenting Kelp Forests | https://www.drivendata.org/competitions/255/kelp-forest-segmentation/
+- [drivendata] Pale Blue Dot: Visualization Challenge | https://www.drivendata.org/competitions/256/pale-blue-dot/
+- [drivendata] Unsupervised Wisdom: Explore Medical Narratives on Older Adult Falls | https://www.drivendata.org/competitions/217/cdc-fall-narratives/
+- [drivendata] Research Rovers: AI Research Assistants for NASA | https://www.drivendata.org/competitions/252/ai-research-assistants/
+- [drivendata] VisioMel Challenge: Predicting Melanoma Relapse | https://www.drivendata.org/competitions/148/visiomel-melanoma/
+- [drivendata] Tick Tick Bloom: Harmful Algal Bloom Detection Challenge | https://www.drivendata.org/competitions/143/tick-tick-bloom/
+- [drivendata] The BioMassters | https://www.drivendata.org/competitions/99/biomass-estimation/
+- [drivendata] Mars Spectrometry 2: Gas Chromatography | https://www.drivendata.org/competitions/97/nasa-mars-gcms/
+- [drivendata] Where&#x27;s Whale-do? | https://www.drivendata.org/competitions/96/beluga-whales/
+### zindi — 0 listed
+- none parsed
+### github-bounties — 15 open
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-12T21:58 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1469
+- [bounty:bshelby88/raen-bounties] BOUNTY: Audit the 402 challenge flow across all 6 gateway tools + fix or documen | see issue | https://github.com/bshelby88/raen-bounties/issues/39
+- [bounty:bshelby88/raen-bounties] BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT in | see issue | https://github.com/bshelby88/raen-bounties/issues/38
+- [bounty:bshelby88/raen-bounties] BOUNTY: Python x402 client for the MCP gateway paid tools/call (EIP-3009 -> real | see issue | https://github.com/bshelby88/raen-bounties/issues/37
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board | see issue | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4433
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, acc | see issue | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, | see issue | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4431
+- [bounty:SPLURT-Station/S.P.L.U.R.T-tg] [BOUNTY] Suggestion #1369 | see issue | https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1466
+- [bounty:siccfo/sic-escrow] Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet  | see issue | https://github.com/siccfo/sic-escrow/issues/26
+- [bounty:siccfo/sic-escrow] Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, fina | see issue | https://github.com/siccfo/sic-escrow/issues/25
+- [bounty:siccfo/sic-escrow] Bounty W1-1 (15 USDC): Read-only SIC task board | see issue | https://github.com/siccfo/sic-escrow/issues/24
+- [bounty:Ikalus1988/MisakaNet] [Bounty] `assistant installed python` — answer 2 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6625
+- [bounty:Ikalus1988/MisakaNet] [Bounty] `alpine directories linux skillevaluator` — answer 2 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6624
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-11T23:16 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1466
+- [bounty:janzeerOrg/janzeer-node] [20 JNZ] Field report: a watch-only node for 7 days on your hardware | see issue | https://github.com/janzeerOrg/janzeer-node/issues/12
