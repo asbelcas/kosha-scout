@@ -1402,3 +1402,47 @@
 - [bounty:digitopia376-sketch/bounty-board] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bounty $3000 | $3,000 | https://github.com/digitopia376-sketch/bounty-board/issues/6
 - [bounty:digitopia376-sketch/bounty-board] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.linea | $3,000 | https://github.com/digitopia376-sketch/bounty-board/issues/5
 - [bounty:digitopia376-sketch/bounty-board] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [Web3] [Bou | $3,000 | https://github.com/digitopia376-sketch/bounty-board/issues/4
+
+## 2026-12-16
+
+### devpost — FETCH FAILED: HTTP Error 403: Forbidden
+### kaggle — SKIPPED (no creds; operator gate: add KAGGLE_USERNAME/KEY as repo secrets)
+### drivendata — 20 listed
+- [drivendata] Data to Discovery: Advancing Space Crops &amp; Astronaut Health | https://www.drivendata.org/competitions/314/data-to-discovery-propose/
+- [drivendata] What&#x27;s Up, Docs? Document Summarization with LLMs | https://www.drivendata.org/competitions/297/whats-up-docs/
+- [drivendata] Flu Shot Learning: Predict H1N1 and Seasonal Flu Vaccines | https://www.drivendata.org/competitions/66/flu-shot-learning/
+- [drivendata] Conser-vision Practice Area: Image Classification | https://www.drivendata.org/competitions/87/competition-image-classification-wildlife-conservation/
+- [drivendata] Richter&#x27;s Predictor: Modeling Earthquake Damage | https://www.drivendata.org/competitions/57/nepal-earthquake/
+- [drivendata] DengAI: Predicting Disease Spread | https://www.drivendata.org/competitions/44/dengai-predicting-disease-spread/
+- [drivendata] Pump it Up: Data Mining the Water Table | https://www.drivendata.org/competitions/7/pump-it-up-data-mining-the-water-table/
+- [drivendata] The Geologic Enhanced Mapping System (GEMS) Prize Challenge | https://www.drivendata.org/competitions/306/competition-doe-gems/
+- [drivendata] DaT Parkinson&#x27;s Challenge | https://www.drivendata.org/competitions/311/dat-parkinsons-challenge/
+- [drivendata] Goodnight Moon, Hello Early Literacy Screening | https://www.drivendata.org/competitions/298/literacy-screening/
+- [drivendata] SNOMED CT Entity Linking Challenge | https://www.drivendata.org/competitions/258/competition-snomed-ct/
+- [drivendata] Kelp Wanted: Segmenting Kelp Forests | https://www.drivendata.org/competitions/255/kelp-forest-segmentation/
+- [drivendata] Pale Blue Dot: Visualization Challenge | https://www.drivendata.org/competitions/256/pale-blue-dot/
+- [drivendata] Unsupervised Wisdom: Explore Medical Narratives on Older Adult Falls | https://www.drivendata.org/competitions/217/cdc-fall-narratives/
+- [drivendata] Research Rovers: AI Research Assistants for NASA | https://www.drivendata.org/competitions/252/ai-research-assistants/
+- [drivendata] VisioMel Challenge: Predicting Melanoma Relapse | https://www.drivendata.org/competitions/148/visiomel-melanoma/
+- [drivendata] Tick Tick Bloom: Harmful Algal Bloom Detection Challenge | https://www.drivendata.org/competitions/143/tick-tick-bloom/
+- [drivendata] The BioMassters | https://www.drivendata.org/competitions/99/biomass-estimation/
+- [drivendata] Mars Spectrometry 2: Gas Chromatography | https://www.drivendata.org/competitions/97/nasa-mars-gcms/
+- [drivendata] Where&#x27;s Whale-do? | https://www.drivendata.org/competitions/96/beluga-whales/
+### zindi — 0 listed
+- none parsed
+### github-bounties — 15 open
+- [bounty:Ikalus1988/MisakaNet] [Bounty] `argument rejected schema` — answer 2 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6777
+- [bounty:alfrexo95/bounty-bot] 🪙 [Web3] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza# | $925 | https://github.com/alfrexo95/bounty-bot/issues/140
+- [bounty:alfrexo95/bounty-bot] 🪙 [Web3] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza | $3,000 | https://github.com/alfrexo95/bounty-bot/issues/139
+- [bounty:digitopia376-sketch/bounty-board] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose | $100 | https://github.com/digitopia376-sketch/bounty-board/issues/39
+- [bounty:digitopia376-sketch/bounty-board] [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA exec | $2,000 | https://github.com/digitopia376-sketch/bounty-board/issues/38
+- [bounty:digitopia376-sketch/bounty-board] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio | $50 | https://github.com/digitopia376-sketch/bounty-board/issues/37
+- [bounty:digitopia376-sketch/bounty-board] [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance | $5,000 | https://github.com/digitopia376-sketch/bounty-board/issues/36
+- [bounty:digitopia376-sketch/bounty-board] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4444 — [Bounty] [BOUNTY $3000 | $3,000 | https://github.com/digitopia376-sketch/bounty-board/issues/35
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOU | $3,000 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4444
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Add regression coverage for faucet top-ups under CI load - Yaci Devkit | see issue | https://github.com/alwaystrueio/devx-bounties/issues/10
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Add chained transaction validation - Cquisitor | see issue | https://github.com/alwaystrueio/devx-bounties/issues/9
+- [bounty:digitopia376-sketch/bounty-board] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000 | $3,000 | https://github.com/digitopia376-sketch/bounty-board/issues/24
+- [bounty:digitopia376-sketch/bounty-board] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $3000 | $3,000 | https://github.com/digitopia376-sketch/bounty-board/issues/23
+- [bounty:digitopia376-sketch/bounty-board] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000 | $3,000 | https://github.com/digitopia376-sketch/bounty-board/issues/22
+- [bounty:digitopia376-sketch/bounty-board] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4438 — [Bounty] [BOUNTY $925]  | $925 | https://github.com/digitopia376-sketch/bounty-board/issues/21
