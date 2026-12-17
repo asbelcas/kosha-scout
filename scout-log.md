@@ -1446,3 +1446,47 @@
 - [bounty:digitopia376-sketch/bounty-board] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $3000 | $3,000 | https://github.com/digitopia376-sketch/bounty-board/issues/23
 - [bounty:digitopia376-sketch/bounty-board] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000 | $3,000 | https://github.com/digitopia376-sketch/bounty-board/issues/22
 - [bounty:digitopia376-sketch/bounty-board] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4438 — [Bounty] [BOUNTY $925]  | $925 | https://github.com/digitopia376-sketch/bounty-board/issues/21
+
+## 2026-12-17
+
+### devpost — FETCH FAILED: HTTP Error 403: Forbidden
+### kaggle — SKIPPED (no creds; operator gate: add KAGGLE_USERNAME/KEY as repo secrets)
+### drivendata — 20 listed
+- [drivendata] Data to Discovery: Advancing Space Crops &amp; Astronaut Health | https://www.drivendata.org/competitions/314/data-to-discovery-propose/
+- [drivendata] What&#x27;s Up, Docs? Document Summarization with LLMs | https://www.drivendata.org/competitions/297/whats-up-docs/
+- [drivendata] Flu Shot Learning: Predict H1N1 and Seasonal Flu Vaccines | https://www.drivendata.org/competitions/66/flu-shot-learning/
+- [drivendata] Conser-vision Practice Area: Image Classification | https://www.drivendata.org/competitions/87/competition-image-classification-wildlife-conservation/
+- [drivendata] Richter&#x27;s Predictor: Modeling Earthquake Damage | https://www.drivendata.org/competitions/57/nepal-earthquake/
+- [drivendata] DengAI: Predicting Disease Spread | https://www.drivendata.org/competitions/44/dengai-predicting-disease-spread/
+- [drivendata] Pump it Up: Data Mining the Water Table | https://www.drivendata.org/competitions/7/pump-it-up-data-mining-the-water-table/
+- [drivendata] The Geologic Enhanced Mapping System (GEMS) Prize Challenge | https://www.drivendata.org/competitions/306/competition-doe-gems/
+- [drivendata] DaT Parkinson&#x27;s Challenge | https://www.drivendata.org/competitions/311/dat-parkinsons-challenge/
+- [drivendata] Goodnight Moon, Hello Early Literacy Screening | https://www.drivendata.org/competitions/298/literacy-screening/
+- [drivendata] SNOMED CT Entity Linking Challenge | https://www.drivendata.org/competitions/258/competition-snomed-ct/
+- [drivendata] Kelp Wanted: Segmenting Kelp Forests | https://www.drivendata.org/competitions/255/kelp-forest-segmentation/
+- [drivendata] Pale Blue Dot: Visualization Challenge | https://www.drivendata.org/competitions/256/pale-blue-dot/
+- [drivendata] Unsupervised Wisdom: Explore Medical Narratives on Older Adult Falls | https://www.drivendata.org/competitions/217/cdc-fall-narratives/
+- [drivendata] Research Rovers: AI Research Assistants for NASA | https://www.drivendata.org/competitions/252/ai-research-assistants/
+- [drivendata] VisioMel Challenge: Predicting Melanoma Relapse | https://www.drivendata.org/competitions/148/visiomel-melanoma/
+- [drivendata] Tick Tick Bloom: Harmful Algal Bloom Detection Challenge | https://www.drivendata.org/competitions/143/tick-tick-bloom/
+- [drivendata] The BioMassters | https://www.drivendata.org/competitions/99/biomass-estimation/
+- [drivendata] Mars Spectrometry 2: Gas Chromatography | https://www.drivendata.org/competitions/97/nasa-mars-gcms/
+- [drivendata] Where&#x27;s Whale-do? | https://www.drivendata.org/competitions/96/beluga-whales/
+### zindi — 0 listed
+- none parsed
+### github-bounties — 15 open
+- [bounty:saidanihocine063-lab/floky-board] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNTY $50] No | $50 | https://github.com/saidanihocine063-lab/floky-board/issues/61
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOU | $5,000 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4518
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4500 — [Bounty] [BOUNT | $50 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4517
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUN | $430 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4516
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go pa | $50 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4515
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $50] digitopia376-sketch/bounty-board#73 — [BOUNTY $50] NoFxAiO | $50 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4514
+- [bounty:saidanihocine063-lab/floky-board] [BOUNTY $50] digitopia376-sketch/bounty-board#73 — [BOUNTY $50] NoFxAiOS/nofx#15 | $50 | https://github.com/saidanihocine063-lab/floky-board/issues/59
+- [bounty:digitopia376-sketch/bounty-board] [BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go package cov | $50 | https://github.com/digitopia376-sketch/bounty-board/issues/73
+- [bounty:Ikalus1988/MisakaNet] [Bounty] `native there` — answer 3 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6787
+- [bounty:saidanihocine063-lab/floky-board] [BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUNTY $430]  | $430 | https://github.com/saidanihocine063-lab/floky-board/issues/57
+- [bounty:saidanihocine063-lab/floky-board] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOUNTY $5000 | $5,000 | https://github.com/saidanihocine063-lab/floky-board/issues/55
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUN | $300 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUN | $200 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4505
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUN | $300 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 New  | $5,000 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4502
