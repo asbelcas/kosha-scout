@@ -1533,3 +1533,46 @@
 - [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNT | $50 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4519
 - [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOU | $5,000 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4518
 - [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUN | $430 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4516
+
+## 2026-12-19
+
+### devpost — FETCH FAILED: HTTP Error 403: Forbidden
+### kaggle — SKIPPED (no creds; operator gate: add KAGGLE_USERNAME/KEY as repo secrets)
+### drivendata — 20 listed
+- [drivendata] Data to Discovery: Advancing Space Crops &amp; Astronaut Health | https://www.drivendata.org/competitions/314/data-to-discovery-propose/
+- [drivendata] What&#x27;s Up, Docs? Document Summarization with LLMs | https://www.drivendata.org/competitions/297/whats-up-docs/
+- [drivendata] Flu Shot Learning: Predict H1N1 and Seasonal Flu Vaccines | https://www.drivendata.org/competitions/66/flu-shot-learning/
+- [drivendata] Conser-vision Practice Area: Image Classification | https://www.drivendata.org/competitions/87/competition-image-classification-wildlife-conservation/
+- [drivendata] Richter&#x27;s Predictor: Modeling Earthquake Damage | https://www.drivendata.org/competitions/57/nepal-earthquake/
+- [drivendata] DengAI: Predicting Disease Spread | https://www.drivendata.org/competitions/44/dengai-predicting-disease-spread/
+- [drivendata] Pump it Up: Data Mining the Water Table | https://www.drivendata.org/competitions/7/pump-it-up-data-mining-the-water-table/
+- [drivendata] The Geologic Enhanced Mapping System (GEMS) Prize Challenge | https://www.drivendata.org/competitions/306/competition-doe-gems/
+- [drivendata] DaT Parkinson&#x27;s Challenge | https://www.drivendata.org/competitions/311/dat-parkinsons-challenge/
+- [drivendata] Goodnight Moon, Hello Early Literacy Screening | https://www.drivendata.org/competitions/298/literacy-screening/
+- [drivendata] SNOMED CT Entity Linking Challenge | https://www.drivendata.org/competitions/258/competition-snomed-ct/
+- [drivendata] Kelp Wanted: Segmenting Kelp Forests | https://www.drivendata.org/competitions/255/kelp-forest-segmentation/
+- [drivendata] Pale Blue Dot: Visualization Challenge | https://www.drivendata.org/competitions/256/pale-blue-dot/
+- [drivendata] Unsupervised Wisdom: Explore Medical Narratives on Older Adult Falls | https://www.drivendata.org/competitions/217/cdc-fall-narratives/
+- [drivendata] Research Rovers: AI Research Assistants for NASA | https://www.drivendata.org/competitions/252/ai-research-assistants/
+- [drivendata] VisioMel Challenge: Predicting Melanoma Relapse | https://www.drivendata.org/competitions/148/visiomel-melanoma/
+- [drivendata] Tick Tick Bloom: Harmful Algal Bloom Detection Challenge | https://www.drivendata.org/competitions/143/tick-tick-bloom/
+- [drivendata] The BioMassters | https://www.drivendata.org/competitions/99/biomass-estimation/
+- [drivendata] Mars Spectrometry 2: Gas Chromatography | https://www.drivendata.org/competitions/97/nasa-mars-gcms/
+- [drivendata] Where&#x27;s Whale-do? | https://www.drivendata.org/competitions/96/beluga-whales/
+### zindi — 0 listed
+- none parsed
+### github-bounties — 14 open
+- [bounty:Ikalus1988/MisakaNet] [Bounty] `files local path task` — answer 2 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6865
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-19T11:53 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1479
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: pars | $50 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4528
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 | $5,000 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4527
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore Ope | $2,000 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4526
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn. | $100 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4525
+- [bounty:Ikalus1988/MisakaNet] [Bounty] `native path supported there` — answer 2 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6861
+- [bounty:Directcode2/floky-board] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose | $100 | https://github.com/Directcode2/floky-board/issues/114
+- [bounty:Directcode2/floky-board] [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA exec | $2,000 | https://github.com/Directcode2/floky-board/issues/113
+- [bounty:Directcode2/floky-board] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio | $50 | https://github.com/Directcode2/floky-board/issues/111
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-18T12:30 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1478
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Add a runnable Mocktail example for validators that read reference inpu | see issue | https://github.com/alwaystrueio/devx-bounties/issues/12
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNT | $50 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4519
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOU | $5,000 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4518
