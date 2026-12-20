@@ -1576,3 +1576,47 @@
 - [bounty:alwaystrueio/devx-bounties] [Bounty] Add a runnable Mocktail example for validators that read reference inpu | see issue | https://github.com/alwaystrueio/devx-bounties/issues/12
 - [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNT | $50 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4519
 - [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOU | $5,000 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4518
+
+## 2026-12-20
+
+### devpost — FETCH FAILED: HTTP Error 403: Forbidden
+### kaggle — SKIPPED (no creds; operator gate: add KAGGLE_USERNAME/KEY as repo secrets)
+### drivendata — 20 listed
+- [drivendata] Data to Discovery: Advancing Space Crops &amp; Astronaut Health | https://www.drivendata.org/competitions/314/data-to-discovery-propose/
+- [drivendata] What&#x27;s Up, Docs? Document Summarization with LLMs | https://www.drivendata.org/competitions/297/whats-up-docs/
+- [drivendata] Flu Shot Learning: Predict H1N1 and Seasonal Flu Vaccines | https://www.drivendata.org/competitions/66/flu-shot-learning/
+- [drivendata] Conser-vision Practice Area: Image Classification | https://www.drivendata.org/competitions/87/competition-image-classification-wildlife-conservation/
+- [drivendata] Richter&#x27;s Predictor: Modeling Earthquake Damage | https://www.drivendata.org/competitions/57/nepal-earthquake/
+- [drivendata] DengAI: Predicting Disease Spread | https://www.drivendata.org/competitions/44/dengai-predicting-disease-spread/
+- [drivendata] Pump it Up: Data Mining the Water Table | https://www.drivendata.org/competitions/7/pump-it-up-data-mining-the-water-table/
+- [drivendata] The Geologic Enhanced Mapping System (GEMS) Prize Challenge | https://www.drivendata.org/competitions/306/competition-doe-gems/
+- [drivendata] DaT Parkinson&#x27;s Challenge | https://www.drivendata.org/competitions/311/dat-parkinsons-challenge/
+- [drivendata] Goodnight Moon, Hello Early Literacy Screening | https://www.drivendata.org/competitions/298/literacy-screening/
+- [drivendata] SNOMED CT Entity Linking Challenge | https://www.drivendata.org/competitions/258/competition-snomed-ct/
+- [drivendata] Kelp Wanted: Segmenting Kelp Forests | https://www.drivendata.org/competitions/255/kelp-forest-segmentation/
+- [drivendata] Pale Blue Dot: Visualization Challenge | https://www.drivendata.org/competitions/256/pale-blue-dot/
+- [drivendata] Unsupervised Wisdom: Explore Medical Narratives on Older Adult Falls | https://www.drivendata.org/competitions/217/cdc-fall-narratives/
+- [drivendata] Research Rovers: AI Research Assistants for NASA | https://www.drivendata.org/competitions/252/ai-research-assistants/
+- [drivendata] VisioMel Challenge: Predicting Melanoma Relapse | https://www.drivendata.org/competitions/148/visiomel-melanoma/
+- [drivendata] Tick Tick Bloom: Harmful Algal Bloom Detection Challenge | https://www.drivendata.org/competitions/143/tick-tick-bloom/
+- [drivendata] The BioMassters | https://www.drivendata.org/competitions/99/biomass-estimation/
+- [drivendata] Mars Spectrometry 2: Gas Chromatography | https://www.drivendata.org/competitions/97/nasa-mars-gcms/
+- [drivendata] Where&#x27;s Whale-do? | https://www.drivendata.org/competitions/96/beluga-whales/
+### zindi — 0 listed
+- none parsed
+### github-bounties — 15 open
+- [bounty:siccfo/sic-escrow] Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f | see issue | https://github.com/siccfo/sic-escrow/issues/111
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-20T13:11 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1481
+- [bounty:Ikalus1988/MisakaNet] [Bounty] `available command portable preserves` — answer 2 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6869
+- [bounty:Ikalus1988/MisakaNet] [Bounty] `way` — answer 3 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6868
+- [bounty:SPLURT-Station/S.P.L.U.R.T-tg] [BOUNTY] Suggestion #1390 | see issue | https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1480
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-20T11:58 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1480
+- [bounty:xaviercallens/runux] Community challenge (free): make RunuX faster and better tested | see issue | https://github.com/xaviercallens/runux/issues/3
+- [bounty:LBD-Literature-Based-Discovery/conjecture-lab] [Bounty · 10-Min First Claim] Literature & novelty audit for #4: Candidate 23rd  | see issue | https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/8
+- [bounty:LBD-Literature-Based-Discovery/conjecture-lab] [Bounty · 1.0× First Claim] Audit #219: Nitroplast organelle importing algal rRN | see issue | https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/7
+- [bounty:LBD-Literature-Based-Discovery/conjecture-lab] [Bounty · 1.0× First Claim] Audit #252: Pangolins & jerboas independently losing | see issue | https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/6
+- [bounty:LBD-Literature-Based-Discovery/conjecture-lab] [Bounty · 0.8× Replication] Independently verify #138: RNA-only group I intron i | see issue | https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/5
+- [bounty:LBD-Literature-Based-Discovery/conjecture-lab] [Bounty · 0.8× Replication] Independently verify #284: Archaeal TnpB relatives c | see issue | https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/4
+- [bounty:rafarfafara/nexus-1] Break-the-Bench bounty: find shortcuts in v2, v3 SCMs or m22_reflex (recognition | see issue | https://github.com/rafarfafara/nexus-1/issues/18
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-19T11:53 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1479
+- [bounty:LBD-Literature-Based-Discovery/conjecture-lab] [Track Lead] META-01: Phage DNA Modifications & CRISPR Immune Arms Race (5 conje | see issue | https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/3
