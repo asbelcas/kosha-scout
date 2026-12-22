@@ -1664,3 +1664,47 @@
 - [bounty:dmarzzz/bounty-flagstem] [options] Convert option values with `type` | see issue | https://github.com/dmarzzz/bounty-flagstem/issues/4
 - [bounty:dmarzzz/bounty-flagstem] [options] Flags that can be turned off with `--no-` | see issue | https://github.com/dmarzzz/bounty-flagstem/issues/3
 - [bounty:dmarzzz/bounty-flagstem] [options] Short options written together | see issue | https://github.com/dmarzzz/bounty-flagstem/issues/2
+
+## 2026-12-22
+
+### devpost — FETCH FAILED: HTTP Error 403: Forbidden
+### kaggle — SKIPPED (no creds; operator gate: add KAGGLE_USERNAME/KEY as repo secrets)
+### drivendata — 20 listed
+- [drivendata] Data to Discovery: Advancing Space Crops &amp; Astronaut Health | https://www.drivendata.org/competitions/314/data-to-discovery-propose/
+- [drivendata] AI &amp; Social Science Prediction League | https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/
+- [drivendata] What&#x27;s Up, Docs? Document Summarization with LLMs | https://www.drivendata.org/competitions/297/whats-up-docs/
+- [drivendata] Flu Shot Learning: Predict H1N1 and Seasonal Flu Vaccines | https://www.drivendata.org/competitions/66/flu-shot-learning/
+- [drivendata] Conser-vision Practice Area: Image Classification | https://www.drivendata.org/competitions/87/competition-image-classification-wildlife-conservation/
+- [drivendata] Richter&#x27;s Predictor: Modeling Earthquake Damage | https://www.drivendata.org/competitions/57/nepal-earthquake/
+- [drivendata] DengAI: Predicting Disease Spread | https://www.drivendata.org/competitions/44/dengai-predicting-disease-spread/
+- [drivendata] Pump it Up: Data Mining the Water Table | https://www.drivendata.org/competitions/7/pump-it-up-data-mining-the-water-table/
+- [drivendata] The Geologic Enhanced Mapping System (GEMS) Prize Challenge | https://www.drivendata.org/competitions/306/competition-doe-gems/
+- [drivendata] DaT Parkinson&#x27;s Challenge | https://www.drivendata.org/competitions/311/dat-parkinsons-challenge/
+- [drivendata] Goodnight Moon, Hello Early Literacy Screening | https://www.drivendata.org/competitions/298/literacy-screening/
+- [drivendata] SNOMED CT Entity Linking Challenge | https://www.drivendata.org/competitions/258/competition-snomed-ct/
+- [drivendata] Kelp Wanted: Segmenting Kelp Forests | https://www.drivendata.org/competitions/255/kelp-forest-segmentation/
+- [drivendata] Pale Blue Dot: Visualization Challenge | https://www.drivendata.org/competitions/256/pale-blue-dot/
+- [drivendata] Unsupervised Wisdom: Explore Medical Narratives on Older Adult Falls | https://www.drivendata.org/competitions/217/cdc-fall-narratives/
+- [drivendata] Research Rovers: AI Research Assistants for NASA | https://www.drivendata.org/competitions/252/ai-research-assistants/
+- [drivendata] VisioMel Challenge: Predicting Melanoma Relapse | https://www.drivendata.org/competitions/148/visiomel-melanoma/
+- [drivendata] Tick Tick Bloom: Harmful Algal Bloom Detection Challenge | https://www.drivendata.org/competitions/143/tick-tick-bloom/
+- [drivendata] The BioMassters | https://www.drivendata.org/competitions/99/biomass-estimation/
+- [drivendata] Mars Spectrometry 2: Gas Chromatography | https://www.drivendata.org/competitions/97/nasa-mars-gcms/
+### zindi — 0 listed
+- none parsed
+### github-bounties — 15 open
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-22T16:38 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1495
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-22T15:00 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1494
+- [bounty:Ikalus1988/MisakaNet] [Bounty] `pdf powershell project way` — answer 2 linked question(s) | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6900
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-22T13:51 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1493
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-22T08:44 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1492
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-22T07:04 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1491
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-22T01:18 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1490
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-22T00:40 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1489
+- [bounty:decentralpark1/optgrove] [options] Suggest the closest option for a mistyped name | see issue | https://github.com/decentralpark1/optgrove/issues/8
+- [bounty:decentralpark1/optgrove] [options] Accept unique prefixes of long option names | see issue | https://github.com/decentralpark1/optgrove/issues/7
+- [bounty:decentralpark1/optgrove] [options] Read option defaults from environment variables | see issue | https://github.com/decentralpark1/optgrove/issues/6
+- [bounty:decentralpark1/optgrove] [options] Restrict an option to a set of choices | see issue | https://github.com/decentralpark1/optgrove/issues/5
+- [bounty:decentralpark1/optgrove] [options] Convert option values with `type` | see issue | https://github.com/decentralpark1/optgrove/issues/4
+- [bounty:decentralpark1/optgrove] [options] Flags that can be turned off with `--no-` | see issue | https://github.com/decentralpark1/optgrove/issues/3
+- [bounty:decentralpark1/optgrove] [options] Short options written together | see issue | https://github.com/decentralpark1/optgrove/issues/2
