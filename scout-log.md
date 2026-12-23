@@ -1708,3 +1708,47 @@
 - [bounty:decentralpark1/optgrove] [options] Convert option values with `type` | see issue | https://github.com/decentralpark1/optgrove/issues/4
 - [bounty:decentralpark1/optgrove] [options] Flags that can be turned off with `--no-` | see issue | https://github.com/decentralpark1/optgrove/issues/3
 - [bounty:decentralpark1/optgrove] [options] Short options written together | see issue | https://github.com/decentralpark1/optgrove/issues/2
+
+## 2026-12-23
+
+### devpost — FETCH FAILED: HTTP Error 403: Forbidden
+### kaggle — SKIPPED (no creds; operator gate: add KAGGLE_USERNAME/KEY as repo secrets)
+### drivendata — 20 listed
+- [drivendata] Data to Discovery: Advancing Space Crops &amp; Astronaut Health | https://www.drivendata.org/competitions/314/data-to-discovery-propose/
+- [drivendata] AI &amp; Social Science Prediction League | https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/
+- [drivendata] What&#x27;s Up, Docs? Document Summarization with LLMs | https://www.drivendata.org/competitions/297/whats-up-docs/
+- [drivendata] Flu Shot Learning: Predict H1N1 and Seasonal Flu Vaccines | https://www.drivendata.org/competitions/66/flu-shot-learning/
+- [drivendata] Conser-vision Practice Area: Image Classification | https://www.drivendata.org/competitions/87/competition-image-classification-wildlife-conservation/
+- [drivendata] Richter&#x27;s Predictor: Modeling Earthquake Damage | https://www.drivendata.org/competitions/57/nepal-earthquake/
+- [drivendata] DengAI: Predicting Disease Spread | https://www.drivendata.org/competitions/44/dengai-predicting-disease-spread/
+- [drivendata] Pump it Up: Data Mining the Water Table | https://www.drivendata.org/competitions/7/pump-it-up-data-mining-the-water-table/
+- [drivendata] The Geologic Enhanced Mapping System (GEMS) Prize Challenge | https://www.drivendata.org/competitions/306/competition-doe-gems/
+- [drivendata] DaT Parkinson&#x27;s Challenge | https://www.drivendata.org/competitions/311/dat-parkinsons-challenge/
+- [drivendata] Goodnight Moon, Hello Early Literacy Screening | https://www.drivendata.org/competitions/298/literacy-screening/
+- [drivendata] SNOMED CT Entity Linking Challenge | https://www.drivendata.org/competitions/258/competition-snomed-ct/
+- [drivendata] Kelp Wanted: Segmenting Kelp Forests | https://www.drivendata.org/competitions/255/kelp-forest-segmentation/
+- [drivendata] Pale Blue Dot: Visualization Challenge | https://www.drivendata.org/competitions/256/pale-blue-dot/
+- [drivendata] Unsupervised Wisdom: Explore Medical Narratives on Older Adult Falls | https://www.drivendata.org/competitions/217/cdc-fall-narratives/
+- [drivendata] Research Rovers: AI Research Assistants for NASA | https://www.drivendata.org/competitions/252/ai-research-assistants/
+- [drivendata] VisioMel Challenge: Predicting Melanoma Relapse | https://www.drivendata.org/competitions/148/visiomel-melanoma/
+- [drivendata] Tick Tick Bloom: Harmful Algal Bloom Detection Challenge | https://www.drivendata.org/competitions/143/tick-tick-bloom/
+- [drivendata] The BioMassters | https://www.drivendata.org/competitions/99/biomass-estimation/
+- [drivendata] Mars Spectrometry 2: Gas Chromatography | https://www.drivendata.org/competitions/97/nasa-mars-gcms/
+### zindi — 0 listed
+- none parsed
+### github-bounties — 15 open
+- [bounty:opencodeiiita/PuppetMon] 1..2...3 | see issue | https://github.com/opencodeiiita/PuppetMon/issues/161
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Test whether agents can combine payment inputs - Transaction and wallet | see issue | https://github.com/alwaystrueio/devx-bounties/issues/26
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Test whether agents can adapt a spending rule - Validator tooling evalu | see issue | https://github.com/alwaystrueio/devx-bounties/issues/25
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Report parameter changes at the effective epoch - Protocol Parameter Al | see issue | https://github.com/alwaystrueio/devx-bounties/issues/24
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Detect outdated examples after a release - Docs Drift | see issue | https://github.com/alwaystrueio/devx-bounties/issues/23
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Look up a UTxO by transaction reference - Ogmios | see issue | https://github.com/alwaystrueio/devx-bounties/issues/22
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Find unspent outputs for an address - Kupo | see issue | https://github.com/alwaystrueio/devx-bounties/issues/21
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Query unspent outputs from a local index - Yaci Store | see issue | https://github.com/alwaystrueio/devx-bounties/issues/20
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Prepare an unsigned transaction offline - cardano-hw-cli | see issue | https://github.com/alwaystrueio/devx-bounties/issues/19
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Verify transaction decoding in a downstream application - Pallas | see issue | https://github.com/alwaystrueio/devx-bounties/issues/18
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Inspect transaction outputs from saved CBOR - CQuisitor | see issue | https://github.com/alwaystrueio/devx-bounties/issues/17
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Request sponsorship for an unsigned payment - UTxOS | see issue | https://github.com/alwaystrueio/devx-bounties/issues/16
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Create and submit a test ADA payment - Evolution SDK | see issue | https://github.com/alwaystrueio/devx-bounties/issues/15
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Build and test an owner-only spending validator - Scalus | see issue | https://github.com/alwaystrueio/devx-bounties/issues/14
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Build and test an owner-only spending validator - OpShin | see issue | https://github.com/alwaystrueio/devx-bounties/issues/13
