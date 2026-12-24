@@ -1752,3 +1752,47 @@
 - [bounty:alwaystrueio/devx-bounties] [Bounty] Create and submit a test ADA payment - Evolution SDK | see issue | https://github.com/alwaystrueio/devx-bounties/issues/15
 - [bounty:alwaystrueio/devx-bounties] [Bounty] Build and test an owner-only spending validator - Scalus | see issue | https://github.com/alwaystrueio/devx-bounties/issues/14
 - [bounty:alwaystrueio/devx-bounties] [Bounty] Build and test an owner-only spending validator - OpShin | see issue | https://github.com/alwaystrueio/devx-bounties/issues/13
+
+## 2026-12-24
+
+### devpost — FETCH FAILED: HTTP Error 403: Forbidden
+### kaggle — SKIPPED (no creds; operator gate: add KAGGLE_USERNAME/KEY as repo secrets)
+### drivendata — 20 listed
+- [drivendata] Data to Discovery: Advancing Space Crops &amp; Astronaut Health | https://www.drivendata.org/competitions/314/data-to-discovery-propose/
+- [drivendata] AI &amp; Social Science Prediction League | https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/
+- [drivendata] What&#x27;s Up, Docs? Document Summarization with LLMs | https://www.drivendata.org/competitions/297/whats-up-docs/
+- [drivendata] Flu Shot Learning: Predict H1N1 and Seasonal Flu Vaccines | https://www.drivendata.org/competitions/66/flu-shot-learning/
+- [drivendata] Conser-vision Practice Area: Image Classification | https://www.drivendata.org/competitions/87/competition-image-classification-wildlife-conservation/
+- [drivendata] Richter&#x27;s Predictor: Modeling Earthquake Damage | https://www.drivendata.org/competitions/57/nepal-earthquake/
+- [drivendata] DengAI: Predicting Disease Spread | https://www.drivendata.org/competitions/44/dengai-predicting-disease-spread/
+- [drivendata] Pump it Up: Data Mining the Water Table | https://www.drivendata.org/competitions/7/pump-it-up-data-mining-the-water-table/
+- [drivendata] The Geologic Enhanced Mapping System (GEMS) Prize Challenge | https://www.drivendata.org/competitions/306/competition-doe-gems/
+- [drivendata] DaT Parkinson&#x27;s Challenge | https://www.drivendata.org/competitions/311/dat-parkinsons-challenge/
+- [drivendata] Goodnight Moon, Hello Early Literacy Screening | https://www.drivendata.org/competitions/298/literacy-screening/
+- [drivendata] SNOMED CT Entity Linking Challenge | https://www.drivendata.org/competitions/258/competition-snomed-ct/
+- [drivendata] Kelp Wanted: Segmenting Kelp Forests | https://www.drivendata.org/competitions/255/kelp-forest-segmentation/
+- [drivendata] Pale Blue Dot: Visualization Challenge | https://www.drivendata.org/competitions/256/pale-blue-dot/
+- [drivendata] Unsupervised Wisdom: Explore Medical Narratives on Older Adult Falls | https://www.drivendata.org/competitions/217/cdc-fall-narratives/
+- [drivendata] Research Rovers: AI Research Assistants for NASA | https://www.drivendata.org/competitions/252/ai-research-assistants/
+- [drivendata] VisioMel Challenge: Predicting Melanoma Relapse | https://www.drivendata.org/competitions/148/visiomel-melanoma/
+- [drivendata] Tick Tick Bloom: Harmful Algal Bloom Detection Challenge | https://www.drivendata.org/competitions/143/tick-tick-bloom/
+- [drivendata] The BioMassters | https://www.drivendata.org/competitions/99/biomass-estimation/
+- [drivendata] Mars Spectrometry 2: Gas Chromatography | https://www.drivendata.org/competitions/97/nasa-mars-gcms/
+### zindi — 0 listed
+- none parsed
+### github-bounties — 15 open
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-24T18:39 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1497
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Recover a multi-query ledger read after disconnection - Ogmios | see issue | https://github.com/alwaystrueio/devx-bounties/issues/35
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Rebuild affected payments when a parent transaction changes - Evolution | see issue | https://github.com/alwaystrueio/devx-bounties/issues/34
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Run an external blueprint in the Scalus emulator - Scalus | see issue | https://github.com/alwaystrueio/devx-bounties/issues/33
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Compare validator releases against saved spends - OpShin | see issue | https://github.com/alwaystrueio/devx-bounties/issues/32
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Preview effective listeners and detect deployment conflicts - Dolos | see issue | https://github.com/alwaystrueio/devx-bounties/issues/31
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Preview sponsorship changes before signing - UTxOS | see issue | https://github.com/alwaystrueio/devx-bounties/issues/30
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-24T14:24 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1496
+- [bounty:Ikalus1988/MisakaNet] [Standing][Good first issue][$0] 接入文档核验：补齐 8 个 docs:null 客户端 /integrations/ 页（官方 | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6972
+- [bounty:Ikalus1988/MisakaNet] [Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭） | see issue | https://github.com/Ikalus1988/MisakaNet/issues/6971
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro | $50 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4558
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop | $50 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4559
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe | $50 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4556
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Ken | $50 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4557
+- [bounty:Solizardking/crust-svm] [Bounty][Round 2] Close one core PR #2 limit (optimizer speedup, u128, or duplic | see issue | https://github.com/Solizardking/crust-svm/issues/7
