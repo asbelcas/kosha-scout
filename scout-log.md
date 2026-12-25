@@ -1796,3 +1796,47 @@
 - [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe | $50 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4556
 - [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Ken | $50 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4557
 - [bounty:Solizardking/crust-svm] [Bounty][Round 2] Close one core PR #2 limit (optimizer speedup, u128, or duplic | see issue | https://github.com/Solizardking/crust-svm/issues/7
+
+## 2026-12-25
+
+### devpost — FETCH FAILED: HTTP Error 403: Forbidden
+### kaggle — SKIPPED (no creds; operator gate: add KAGGLE_USERNAME/KEY as repo secrets)
+### drivendata — 20 listed
+- [drivendata] Data to Discovery: Advancing Space Crops &amp; Astronaut Health | https://www.drivendata.org/competitions/314/data-to-discovery-propose/
+- [drivendata] AI &amp; Social Science Prediction League | https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/
+- [drivendata] What&#x27;s Up, Docs? Document Summarization with LLMs | https://www.drivendata.org/competitions/297/whats-up-docs/
+- [drivendata] Flu Shot Learning: Predict H1N1 and Seasonal Flu Vaccines | https://www.drivendata.org/competitions/66/flu-shot-learning/
+- [drivendata] Conser-vision Practice Area: Image Classification | https://www.drivendata.org/competitions/87/competition-image-classification-wildlife-conservation/
+- [drivendata] Richter&#x27;s Predictor: Modeling Earthquake Damage | https://www.drivendata.org/competitions/57/nepal-earthquake/
+- [drivendata] DengAI: Predicting Disease Spread | https://www.drivendata.org/competitions/44/dengai-predicting-disease-spread/
+- [drivendata] Pump it Up: Data Mining the Water Table | https://www.drivendata.org/competitions/7/pump-it-up-data-mining-the-water-table/
+- [drivendata] The Geologic Enhanced Mapping System (GEMS) Prize Challenge | https://www.drivendata.org/competitions/306/competition-doe-gems/
+- [drivendata] DaT Parkinson&#x27;s Challenge | https://www.drivendata.org/competitions/311/dat-parkinsons-challenge/
+- [drivendata] Goodnight Moon, Hello Early Literacy Screening | https://www.drivendata.org/competitions/298/literacy-screening/
+- [drivendata] SNOMED CT Entity Linking Challenge | https://www.drivendata.org/competitions/258/competition-snomed-ct/
+- [drivendata] Kelp Wanted: Segmenting Kelp Forests | https://www.drivendata.org/competitions/255/kelp-forest-segmentation/
+- [drivendata] Pale Blue Dot: Visualization Challenge | https://www.drivendata.org/competitions/256/pale-blue-dot/
+- [drivendata] Unsupervised Wisdom: Explore Medical Narratives on Older Adult Falls | https://www.drivendata.org/competitions/217/cdc-fall-narratives/
+- [drivendata] Research Rovers: AI Research Assistants for NASA | https://www.drivendata.org/competitions/252/ai-research-assistants/
+- [drivendata] VisioMel Challenge: Predicting Melanoma Relapse | https://www.drivendata.org/competitions/148/visiomel-melanoma/
+- [drivendata] Tick Tick Bloom: Harmful Algal Bloom Detection Challenge | https://www.drivendata.org/competitions/143/tick-tick-bloom/
+- [drivendata] The BioMassters | https://www.drivendata.org/competitions/99/biomass-estimation/
+- [drivendata] Mars Spectrometry 2: Gas Chromatography | https://www.drivendata.org/competitions/97/nasa-mars-gcms/
+### zindi — 0 listed
+- none parsed
+### github-bounties — 15 open
+- [bounty:INDIGOAZUL/la-tanda-web] [BUG] Settings tabs overlap on phones (configuracion.html) | see issue | https://github.com/INDIGOAZUL/la-tanda-web/issues/445
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-25T14:11 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1505
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-25T13:32 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1504
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-25T13:32 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1503
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web | $50 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4563
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Ken | $50 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4562
+- [bounty:Bx1-dev/bounty-board] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agent | $50 | https://github.com/Bx1-dev/bounty-board/issues/118
+- [bounty:Bx1-dev/bounty-board] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNT | $50 | https://github.com/Bx1-dev/bounty-board/issues/117
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-25T06:23 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1502
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-25T05:46 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1501
+- [bounty:alfrexo95/bounty-bot] 🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [ | $7 | https://github.com/alfrexo95/bounty-bot/issues/144
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $50] welshDog/HyperCode-V1#81 — Claim: crear 3 ejemplos de Hype | $50 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4561
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-25T00:16 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1500
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-24T23:25 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1499
+- [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-24T20:09 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1498
