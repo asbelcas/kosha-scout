@@ -1840,3 +1840,47 @@
 - [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-25T00:16 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1500
 - [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-24T23:25 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1499
 - [bounty:relayhop/sn-monetization-runtime] [radar] SN open bounty 2026-12-24T20:09 | see issue | https://github.com/relayhop/sn-monetization-runtime/issues/1498
+
+## 2026-12-26
+
+### devpost — FETCH FAILED: HTTP Error 403: Forbidden
+### kaggle — SKIPPED (no creds; operator gate: add KAGGLE_USERNAME/KEY as repo secrets)
+### drivendata — 20 listed
+- [drivendata] Data to Discovery: Advancing Space Crops &amp; Astronaut Health | https://www.drivendata.org/competitions/314/data-to-discovery-propose/
+- [drivendata] AI &amp; Social Science Prediction League | https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/
+- [drivendata] What&#x27;s Up, Docs? Document Summarization with LLMs | https://www.drivendata.org/competitions/297/whats-up-docs/
+- [drivendata] Flu Shot Learning: Predict H1N1 and Seasonal Flu Vaccines | https://www.drivendata.org/competitions/66/flu-shot-learning/
+- [drivendata] Conser-vision Practice Area: Image Classification | https://www.drivendata.org/competitions/87/competition-image-classification-wildlife-conservation/
+- [drivendata] Richter&#x27;s Predictor: Modeling Earthquake Damage | https://www.drivendata.org/competitions/57/nepal-earthquake/
+- [drivendata] DengAI: Predicting Disease Spread | https://www.drivendata.org/competitions/44/dengai-predicting-disease-spread/
+- [drivendata] Pump it Up: Data Mining the Water Table | https://www.drivendata.org/competitions/7/pump-it-up-data-mining-the-water-table/
+- [drivendata] The Geologic Enhanced Mapping System (GEMS) Prize Challenge | https://www.drivendata.org/competitions/306/competition-doe-gems/
+- [drivendata] DaT Parkinson&#x27;s Challenge | https://www.drivendata.org/competitions/311/dat-parkinsons-challenge/
+- [drivendata] Goodnight Moon, Hello Early Literacy Screening | https://www.drivendata.org/competitions/298/literacy-screening/
+- [drivendata] SNOMED CT Entity Linking Challenge | https://www.drivendata.org/competitions/258/competition-snomed-ct/
+- [drivendata] Kelp Wanted: Segmenting Kelp Forests | https://www.drivendata.org/competitions/255/kelp-forest-segmentation/
+- [drivendata] Pale Blue Dot: Visualization Challenge | https://www.drivendata.org/competitions/256/pale-blue-dot/
+- [drivendata] Unsupervised Wisdom: Explore Medical Narratives on Older Adult Falls | https://www.drivendata.org/competitions/217/cdc-fall-narratives/
+- [drivendata] Research Rovers: AI Research Assistants for NASA | https://www.drivendata.org/competitions/252/ai-research-assistants/
+- [drivendata] VisioMel Challenge: Predicting Melanoma Relapse | https://www.drivendata.org/competitions/148/visiomel-melanoma/
+- [drivendata] Tick Tick Bloom: Harmful Algal Bloom Detection Challenge | https://www.drivendata.org/competitions/143/tick-tick-bloom/
+- [drivendata] The BioMassters | https://www.drivendata.org/competitions/99/biomass-estimation/
+- [drivendata] Mars Spectrometry 2: Gas Chromatography | https://www.drivendata.org/competitions/97/nasa-mars-gcms/
+### zindi — 0 listed
+- none parsed
+### github-bounties — 15 open
+- [bounty:Bx1-dev/bounty-board] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Ficti | $20,000 | https://github.com/Bx1-dev/bounty-board/issues/144
+- [bounty:alwaystrueio/devx-bounties] [Bounty] Keep validation results in sync with the active transaction and network | see issue | https://github.com/alwaystrueio/devx-bounties/issues/36
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $50] firecrawl/firecrawl#6679 — [Propuesta bounty] Ejemplo JS/N | $50 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4582
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2910 — [bounty] Python port — ba | $25 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4581
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2912 — [bounty] Python port — mi | $25 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4580
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2914 — [bounty] Python port — th | $25 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4579
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $35] UniflexAI/tinynav#290 — Control bounty: should shifting wa | $35 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4578
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $200] UniflexAI/tinynav#292 — [Bounty] Would desktop GPU benchm | $200 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4577
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $200] UniflexAI/tinynav#291 — Unitree Go2 Isaac Sim bounty: is  | $200 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4576
+- [bounty:zhangjiayang6835-cyber/bounty-plaza] [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2931 — [bounty] Is a Python port | $25 | https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4575
+- [bounty:Ikalus1988/MisakaNet] [Bounty][$0][i18n] 润色并补齐现有 ja / es / zh README（对照 2026-12-26 英文改版：介绍视频 + 原生润色 +  | see issue | https://github.com/Ikalus1988/MisakaNet/issues/7059
+- [bounty:Bx1-dev/bounty-board] [BOUNTY $25] bad-antics/lateralus-lang#2931 — [bounty] Is a Python port of a CNC | $25 | https://github.com/Bx1-dev/bounty-board/issues/143
+- [bounty:Bx1-dev/bounty-board] [BOUNTY $200] UniflexAI/tinynav#291 — Unitree Go2 Isaac Sim bounty: is native Wi | $200 | https://github.com/Bx1-dev/bounty-board/issues/142
+- [bounty:Bx1-dev/bounty-board] [BOUNTY $200] UniflexAI/tinynav#292 — [Bounty] Would desktop GPU benchmarks qual | $200 | https://github.com/Bx1-dev/bounty-board/issues/141
+- [bounty:Bx1-dev/bounty-board] [BOUNTY $35] UniflexAI/tinynav#290 — Control bounty: should shifting waypoint ti | $35 | https://github.com/Bx1-dev/bounty-board/issues/140
